@@ -62,6 +62,28 @@ export function Footer() {
             </div>
 
             <div className="min-w-0">
+              <div className="text-[13px] font-bold text-[#454745]">Legal</div>
+              <ul className="mt-2 flex flex-col">
+                <li>
+                  <a
+                    href="/privacy"
+                    className="flex min-h-[44px] items-center text-[15px] font-semibold text-[#0E0F0C] hover:text-[#163300]"
+                  >
+                    Privacy Policy
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/terms"
+                    className="flex min-h-[44px] items-center text-[15px] font-semibold text-[#0E0F0C] hover:text-[#163300]"
+                  >
+                    Terms of Service
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div className="min-w-0">
               <div className="text-[13px] font-bold text-[#454745]">Support</div>
               <ul className="mt-2 flex flex-col">
                 <li>
