@@ -1,15 +1,7 @@
 services:
-  - type: web
+  - type: static_site
     name: sort-that-rent-landing
-    env: node
-    runtime: node
     buildCommand: npm install && npm run build
-    startCommand: npm start
-    healthCheckPath: /
+    publishDirectory: out
     autoDeploy: true
     plan: starter
-    envVars:
-      - key: NODE_ENV
-        value: production
-      - key: PORT
-        value: 10000
