@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: str-landing
+    name: sort-that-rent-landing
     env: node
     runtime: node
     buildCommand: npm install && npm run build
